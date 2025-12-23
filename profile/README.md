@@ -1,4 +1,4 @@
-# Laboratory of Microbial Cell Mechanisms 👋
+# Laboratory of Applied Molecular Microbiology 👋
 (微生物細胞機構学分野)
 
 **Kyoto University, Graduate School of Biostudies**
